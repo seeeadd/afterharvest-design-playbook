@@ -1,5 +1,10 @@
 # The VIP (upsell) page
 
+> **Current state (Nov 22):** Ana's VIP page is now its own blue Aegean world (pink door kept), the free-vs-VIP table
+> is section 2, the order card reads "Make me a VIP." with a crown, VIP closes for real at the end of Day 2 (Wed Dec 9,
+> 1:30 pm New York), phones show local start times and a smiling video still, and every buy button shows "Opening
+> secure checkout…" (ui-kit §19, §20). Full account: `playbook/HANDOFF-pages-chat.md` in `seeeadd/2026-ana-calin`.
+
 The page people land on right after they register for a free event: one paid upgrade, offered calmly, that the
 visitor sells to themselves. This file is the standard for every client. Ana Calin's `/vip/` page (The Exit Plan,
 $67) is the worked example: `2026-ana-calin/vip/index.html` plus `assets/vip-motion.js`.

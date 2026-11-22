@@ -1,4 +1,10 @@
 > Generic rules for every client's registration page. Each rule is written so it carries to any client in their own
+
+> **Current state (Nov 22):** Ana's registration page changed after this file's sections were written: the headline is
+> "If I Wanted to 5x My Salary in 2027, Here's What I'd Build First." (flows and balances, copy.md §14, layout §17), the
+> phone and iPad hero order is headline, promise, video, Ana, gift line, form (layout §16), the sticky bars are on for
+> everyone, the Offer Flow window plays her real screen recording, and every waiting button has a loading state (ui-kit
+> §19 to §21). Full account: `playbook/HANDOFF-pages-chat.md` in `seeeadd/2026-ana-calin`.
 > brand; Ana Calin's "The Exit Plan" page (https://exitplan.howwegrowtoday.com, `index.html` in seeeadd/2026-ana-calin)
 > is the worked example, with exact values, copy and selectors. Her facts live in `../clients/ana-calin.md`.
 

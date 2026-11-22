@@ -704,3 +704,16 @@ live. Do the work for them, so nothing feels manual or optional.
   another answer). It reaches the sheet as "Something else: their words".
 - **Every form sends somewhere real, and says so honestly.** No "demo" mode that shows "Got it" without sending (Nov 10:
   the VIP ready-check form did this). On failure keep their words and show an error they can retry.
+
+## J14. Before saying "live" (Nov 12 to 21)
+
+- **Look for anything that hides the feature:** A/B cookies, closed states, `?now` tests. Test as a visitor in the
+  other bucket (Ana's sticky bars were hidden for half of visitors by an old cookie).
+- **Name everything the publish carries.** Other chats push to the same work branch; list `origin/main..HEAD` and tell
+  Sean what is not yours.
+- **Check the integrations, not only the page:** a read-only call that proves the email platform still accepts the key
+  (Ana: `/api/ana-feed/` returns a number for `count`). The Sheet's Kit column shows "error 401" when the client's
+  email platform account is unpaid; check billing first.
+- **Every button that waits shows it is working,** tested with the network slowed down (ui-kit.md §20).
+- **Real devices:** say plainly what was only emulated (no WebKit, no real iPhone) and ask Sean to check on his phone
+  and an older one.

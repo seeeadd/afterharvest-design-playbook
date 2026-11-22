@@ -189,3 +189,10 @@ after every video round.
 - A fresh chat for each video, starting from the kit guide.
 - Notes in batches; contact sheets, not frame by frame; one review agent pass at the end.
 - The first video took about 5.1M new tokens in one long chat. The target per video is about 200k.
+
+## 12. On the page: stills and overlays (Nov 14)
+
+- The still people see before pressing play is chosen by looking at the frames (smile, eyes open), never the first frame.
+  The client cares how she looks in it (Ana: "stop the frame on a scene in which I don't look this drunk").
+- Nothing the page puts on the video (sound pill, play button, labels) covers her face; place it per video by looking at
+  the still. Details: `pages/ui-kit.md` §19.

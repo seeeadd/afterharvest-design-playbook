@@ -64,5 +64,10 @@ The playbook improves only if every chat writes back to it.
 - He decides; you recommend. When he asks "what do you think?", give a clear judgement with the reason, even if it
   disagrees with him ("you don't have to agree with me").
 - Never fabricate: no invented numbers, testimonials, names or "people registered" counts. Only real data.
+- **Messages Sean forwards to a client:** short, plain, straight to what happened and what they need to do. No "quick
+  heads up", no warm-up, no long background (Sean, Nov 17: "stop saying quick heads up. make it short and simple
+  straightforward"; then "simpler"). Written as from Sean. Never send it yourself.
+- **"Publish" covers what was on the branch when he said it.** A later change needs a new "publish". When he gives it
+  ahead ("you can publish"), publish once it is fixed and say so.
 - Trademarks: don't copy logos or app icons of real brands closely enough to be mistaken for them, even with small
   changes. Make an original that reads the same way (for example, our green video-call icon instead of FaceTime's).

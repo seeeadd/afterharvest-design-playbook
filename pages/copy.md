@@ -580,6 +580,10 @@ Verbatim from `vip/index.html`, from Sean's full VIP page copy of Nov 1, 2026, p
 
 ## 11. Confirmation pages (`confirmed/`, `vip-confirmed/`)
 
+> Superseded Nov 10 by Sean's new confirmation copy (hero "You're in. Let's get you ready.", steps WhatsApp, calendar,
+> email, questions). The current structure is in [confirmation-pages.md](confirmation-pages.md); the lines below are the
+> history.
+
 - **Top:** H1 = seat saved + number of quick steps: "Your seat is saved. Four quick steps before you go." (VIP: "You're
   VIP[, first]. Four quick steps before you go.", lead "Your receipt is in your email. Join the VIP WhatsApp group,
   move my emails to your inbox, add all four days to your calendar, then answer seven quick questions. Your answers
@@ -631,3 +635,22 @@ Verbatim from `vip/index.html`, from Sean's full VIP page copy of Nov 1, 2026, p
 7. Highlights subtle, one per paragraph, bold with them.
 8. When a claim changes, every later page (VIP, confirmation, emails) is checked for the old claim.
 9. Corrections logged in `../feedback-log.md` and promoted here (`../SOP.md` D).
+
+## 14. Headlines, the proof line and link previews (Nov 12 to 14)
+
+- **The proof line stays above the headline** when the headline changes (Sean: "dont remove the 1.4m on top of the
+  headline"). Ana: "My Newsletter Business Has Made $1.4M."
+- **Title case in the headline,** like the rest of it, even when the client writes part of it lower case. Ana's
+  "Here's what I'd build first" went in as "Here's What I'd Build First."
+- **The client's last word wins.** Ana's final headline (Nov 14): "If I Wanted to 5x My Salary in 2027, Here's What I'd
+  Build First." ("This makes people curious"). "5x" is the verb: when Sean said remove "Earn", he then said "don't remove
+  to".
+- **Everything that repeats the headline changes with it:** the meta description, og and twitter descriptions, the
+  og:image:alt text, the link preview image (re-render it under a new file name so apps fetch it again), and any other
+  page that carries it (Ana's waitlist). Ana noticed an old preview that still said "leave my job". Capitalise the same
+  way in the preview ("Here's" with a capital H, Sean Nov 14).
+- **No quitting language for Ana** (Ana, Nov 13: "Some people don't want to leave and I don't encourage them without a
+  running business"): no "leave your job", "quit", "hand in your notice", "leaving date", "side hustle", "I want out
+  by 2027". "Replace my salary" and "5x my salary" are fine: they describe the size of the business.
+- **A small coloured highlight can point at the gift** in the hero (Ana: "Exit Number calculator" with a subtle blue
+  highlighter, the site blue at 20%, lower half of the line).

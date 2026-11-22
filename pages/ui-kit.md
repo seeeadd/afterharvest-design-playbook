@@ -334,8 +334,15 @@ finish, titles wrap cleanly. Sean: "Make it better in general. Fix the mockups u
   `#mbar .md` rewritten by the visitor-time script).
 - It must fit from 320px with the button on one line and the arrow on screen. On the narrowest phones (389px and
   below) the event name part hides (`.mx`).
-- Ana runs it as a test: half of phone visitors get the bar (`ana_sticky` cookie on/off for 90 days, sent to Kit as
-  `sticky_variant`).
+- ~~Ana runs it as a test: half of phone visitors get the bar (`ana_sticky` cookie on/off for 90 days, sent to Kit as
+  `sticky_variant`).~~ **Ended Nov 12:** Sean landed in "off" and saw no bars ("no sticky header or the button on
+  me"). The bars are on for everyone (`var variant = 'on'`). Before saying a feature is live, check for switches that
+  hide it and test as a visitor in the other bucket.
+- **Phones, Nov 12** (Sean: "narrow and thin but still very visible... to a 40-year-old's eye"): the bottom bar is one
+  full-width button, 50px tall, 17px label, max 520px wide, safe-area padding, no countdown beside it. A slim top bar
+  (Ana's face, the dates in the visitor's own city, a small "Starts in 24d 5h" pill) slides in once the headline has
+  scrolled away (Ana `.pbar`, `assets/reg-mobile.css`). iPad portrait (768 to 900px) uses the laptop header instead and
+  has no bottom bar (Sean: "For an iPad, I think you can use the sticky header we have for the laptop").
 - Still to do:
   - below 390px Ana's bar also hides "(it's free)" (`.mbar .btn .bq{display:none}`), which conflicts with "Don't
     remove for free." Fix by tightening the bar, not by dropping the word;
@@ -557,9 +564,9 @@ and bottom bar buttons always carry it in the label itself. Never drop it to sav
   on the window's corner where it never covers slide content, a green speaking ring while she talks. Sean: "I want
   Anna's face screen to have some variation, like have it different each day, like a different video frame maybe, and I
   want her face to show exactly." Ana `.lv .lv-cam` (a different still per day, `.talk` adds the green ring).
-- Phones: the portrait edit opens full screen in a lightbox (X, backdrop and Escape close it); when it ends, the
-  lightbox closes and the page scrolls the hero form into view, since the host ends by asking for the name and email.
-  Video files load only on the first tap (`preload="none"`).
+- ~~Phones: the portrait edit opens full screen in a lightbox (X, backdrop and Escape close it)...~~ Superseded Nov 9
+  and Nov 12: phones play the portrait edit inline in a phone frame (see "Phone video" below). When it ends, the page
+  still scrolls the next action into view (`onPhoneEnd`).
 - No event dates inside a page video for now. Sean: "By the way, we're not going to include the dates yet."
 - Still to do: muted autoplay with captions (first lines must work without sound) and a short silent hero loop were
   planned, not built; the client's own voice for any narration, never an AI voice.
@@ -706,3 +713,50 @@ the profile pictures of the free and VIP chat groups.
 - No placeholder photo: a light loading animation until the first frame.
 - Phones show the portrait edit inline in a realistic phone (titanium edge, bezel outside the screen, island), about two
   thirds of the screen wide, never full screen. The screen is exactly the video's ratio so there are no bars.
+
+## 19. Phone video: still, play button, sound pill (Nov 12 to 14)
+
+One shared player for every page (Ana `assets/wistia-vsl.js`, `WVSL({..., poster, phoneStill, pill})`).
+
+- **Never an empty frame.** Older iPhones, Low Power Mode and blocked autoplay showed an empty or broken video until a
+  refresh. Show a still of the host at once and swap to the player only when it is really playing.
+- **The still is chosen, never the first frame.** Look at a contact sheet of the whole video, then a 0.25 s strip around
+  the best moment: smile, eyes open, mouth soft. Ana: "stop the frame on a scene in which I don't look this drunk".
+  Ana's stills: registration 152.5 s, VIP 29.0 s, confirmations 61.0 s.
+- **Phones hold the still until the tap** (Sean: "on mobile it doesn't loop at all"): no silent preview on phones; if the
+  host platform autoplays anyway, pause it. The tap starts the video from the top with sound; at the end the still
+  returns. Laptops keep the silent moving preview.
+- **A play button people recognise** (Sean: "people might not think it's a video"): on phones the pill's icon is a round
+  white play button with a coloured triangle and a soft pulse (still under reduced motion), the sound bars kept. Laptop
+  pills keep the speaker, because the video already moves there.
+- **The pill never covers the face.** It sits where the still has no face, set per video (Ana: registration 71% down,
+  VIP 65%, confirmations 82%). Centring it put it across her nose; look at the still before placing any overlay.
+- **"Watch full screen" button under the phone frame** beats auto full screen on tap (keeps the page and its own button
+  in view, the native player has its own controls). It calls the page's full screen, then the iPhone video's.
+- **The phone frame** is as wide as the screen allows without being taller than the screen:
+  `min(86vw, 370px, (100svh - 130px) * 9/16 + bezel)`.
+- Old browsers without custom elements get the host platform's plain iframe player.
+
+## 20. Loading states (Sean, Nov 15)
+
+"After you click Register, Save My Seat, it gets stuck for a while, and you don't know it's redirecting... people might
+think this is broken." Every button that waits on the network or a redirect shows that it is working.
+
+- On press: a turning ring and a short line of what is happening, in the host's plain words ("Saving your seat…",
+  "Opening secure checkout…", "Sending…"). After about 3.5 s a second, reassuring line ("Taking you to your next
+  step…") so it never looks frozen.
+- The button keeps its width (nothing jumps), is disabled (no double sign-ups), and a polite live region says the same
+  for screen readers. Small header buttons get a short line ("Opening…").
+- Coming back with the browser's Back (from the checkout) resets every busy button (`pageshow` with `persisted`).
+- On failure: the button comes back and the form keeps their words.
+- Where: every sign-up form, waitlist forms, every buy button to the checkout, a "no thanks" that moves to another
+  page, review and question forms. Not on instant local forms.
+- Ana: `assets/busy.js` (`AnaBusy.on(btn, text, laterText)` / `AnaBusy.off(btn)`, or `data-busy="..."` on a link).
+- Test it with the network slowed on purpose (route the form endpoint and checkout with a 7 s delay).
+
+## 21. A drawn button works (Sean, Nov 14)
+
+"Make sure the button on Save My Offer stack is also clickable. This little tiny thing." Anything inside a mock-up that
+looks like a button does what the page's real button does (Ana: the Offer Flow window's "Save my offer stack" opens the
+sign-up), with a readable minimum size and a 44px tap area. Only the purely decorative parts stay hidden from screen
+readers.

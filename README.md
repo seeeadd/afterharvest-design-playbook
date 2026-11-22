@@ -27,6 +27,7 @@ every client, plus a short file per client. It learns: every chat that gets feed
 | `pages/` | **registration (opt-in) and VIP pages**: start with `pages/page-sop.md` (how a page job runs + the judge checklist) |
 | `pages/registration-page.md` | the registration page section by section: purpose, layout, alignment, gaps, copy pattern, assets, motion |
 | `pages/vip-page.md` | the VIP upsell page, section by section |
+| `pages/confirmation-pages.md` | the free and VIP confirmation pages: order, steps, times, phones |
 | `pages/ui-kit.md` | header, forms, buttons (and "free" on every button), popup, phone bar, tickets, badges, time zones, line breaks |
 | `pages/layout-type-spacing.md` | alignment, type scale, gaps, balance, laptops, big monitors, devices |
 | `pages/copy.md` | page copy rules, with Ana's final copy as the worked example |

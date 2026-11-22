@@ -1,6 +1,9 @@
 # Client: Ana Calin (How We Grow) · The Exit Plan
 
-> **Fresh chat?** Full context of the Oct 25 to Nov 8 main chat (pages, repos, rules, preferences, the waitlist, open items, mistakes to avoid) is `playbook/HANDOFF-main-chat.md` in `seeeadd/2026-ana-calin`, branch `claude/quirky-franklin-etidvi`; the evidence is `playbook/transcripts/` there.
+> **Fresh chat about Ana's pages?** Read `playbook/HANDOFF-pages-chat.md` in `seeeadd/2026-ana-calin` first (Nov 9 to
+> 22: the site as it is now, the shared video player, loading states, phones, Kit and the Sheet, open items).
+>
+> **Older context:** full context of the Oct 25 to Nov 8 main chat (pages, repos, rules, preferences, the waitlist, open items, mistakes to avoid) is `playbook/HANDOFF-main-chat.md` in `seeeadd/2026-ana-calin`, branch `claude/quirky-franklin-etidvi`; the evidence is `playbook/transcripts/` there.
 
 
 ## Facts (check before using; the newest copy doc wins)
@@ -31,9 +34,14 @@
   - the live group review;
   - the Offer Clarity Sprint.
 - **Program:** The Exit Lab.
-- **Kit plan:** the site’s Kit API (sign-ups, waitlist, survey, VIP tags, live counter) only works on a paid Kit plan. When it lapsed (Nov 17, about 22:00) every sign-up logged "error 401" in the Sheet’s Kit column and people were not added; Ana paid and it came back (checked Nov 21). If the Kit column shows "error 401", check the Kit plan first.
-- **Kit account:** "Substackulous" (Ana’s). Nov 17 to 18: the card failed three times, Kit marked it unpaid and blocked the API, so every site call to Kit returned 401 (sign-ups, VIP tags, waitlist, survey, live counter). The Sheet kept every sign-up. If the Kit column shows 401, check Kit billing first.
+- **Kit (email):** Ana's account "Substackulous". The site's Kit API (sign-ups, waitlist, survey, VIP tags, live counter)
+  only works while the account is paid. Nov 17 to 21 it was unpaid, Kit blocked the API and every sign-up logged "error
+  401" in the Sheet's Kit column (the Sheet kept them all); Ana paid and it came back. If the Kit column shows 401, check
+  Kit billing first. Health check (read-only): `/api/ana-feed/` returns a number for `count`.
 - **Headline (Nov 14, Ana’s last word):** "If I Wanted to 5x My Salary in 2027, Here’s What I’d Build First." under "My Newsletter Business Has Made $1.4M." (Ana: "this makes people curious"). No "earn"; keep "to". Link preview, meta and og must match it.
+- **No quitting language** (Ana, Nov 13): no "leave your job", "quit", "side hustle", "leaving date"; "replace my
+  salary" and "5x my salary" are fine.
+- **Messages to Ana** (Sean forwards them): short, plain, what happened and what she needs to do. No "quick heads up".
 - **Ana’s video stills:** she cares how she looks in the still. Pick a frame where she smiles with eyes open (phone stills: registration 152.5 s, VIP 29.0 s, confirmations 61.0 s), never the first frame by default.
 - **Ana’s Offer Flow** (free AI tool, linked from both confirmation pages): https://www.monetisesubstack.com/ana-ai-offer-flow (Sean, Nov 14).
 - **Site:** https://exitplan.howwegrowtoday.com · **repo:** seeeadd/2026-ana-calin · **work branch:**
@@ -105,15 +113,26 @@
 | `/vip-confirmed/` | VIP confirmation |
 | `/program/` | The Exit Lab |
 | `/exit-number/` | calculator |
+| `/waitlist/` | early-invite waitlist (same headline as registration) |
+
+State of each page at Nov 22: `playbook/HANDOFF-pages-chat.md` section 3. Confirmation pages: `pages/confirmation-pages.md`.
 
 ## Videos
 
 - **Fresh chat about her videos?** Read `playbook/HANDOFF-video-chat.md` in `seeeadd/2026-ana-calin` first, then
   `tools/film/VIDEO-KIT.md` there. Every message Sean sent in the video chats is in
   `playbook/transcripts/video-chat-digest-2026-11-04_to_11-09.md`.
-- **Hosting:** both pages play from Wistia through `assets/wistia-vsl.js` (an 8 s silent preview loops, a press
-  restarts with sound). Registration desktop `995puecipz`, phone `z5mv5t5sf5`; VIP desktop `5j7jxvhlbz`, phone
-  `t0jit9k8nm`. Never commit video files.
+- **Hosting:** every page plays from Wistia through `assets/wistia-vsl.js` (laptops: an 8 s silent preview loops, a press
+  restarts with sound; phones: a chosen smiling still until the tap, a play button in the "Tap for sound" pill placed
+  below her face, a "Watch full screen" button). Never commit video files.
+
+  | page | desktop | phone | phone still | pill |
+  |---|---|---|---|---|
+  | registration | 995puecipz | z5mv5t5sf5 | 152.5 s | 71% |
+  | VIP | qkrlqlwwcr | h1acvjpuks | 29.0 s | 65% |
+  | both confirmations | 7fe006bo2z | vy4l2af396 | 61.0 s | 82% |
+
+  (Older ids, no longer on the pages: VIP 5j7jxvhlbz / t0jit9k8nm, confirmation 6pvi8h65h5 / 37zb9ef3zj.)
 - **Registration video:** 1560x1008 and 1080x1920, 3:12, delivered at 1.25x (2:34). Coast, her studio and her desk room.
   The sunflower is on screen throughout. The close is "LIVE on Zoom" with a hold.
 - **VIP video:** made with the kit (`tools/film/videos/vip/`), 1.2x (1:23). The sunflower wears a king crown. Sean redrew

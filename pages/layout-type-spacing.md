@@ -345,8 +345,10 @@ Full rules: [registration-page.md](registration-page.md) §23, [vip-page.md](vip
 - **Work in passes:** desktop and laptop first, then phones and tablets (portrait AND landscape), then every device
   (Android vs iPhone). Sean: "But for now, we're going to optimize the desktop and the laptop." and "if it's portrait
   for the tablet or if it's landscape, you should also think of that".
-- **Registration hero on phones:** one column; pill, headline, sub line, then the form with its button on the first
-  screen, then the video and the rest ("see the form ASAP"). Desktop-only extras (booking strip, drawings, the frozen
+- ~~**Registration hero on phones:** one column; pill, headline, sub line, then the form with its button on the first
+  screen, then the video and the rest ("see the form ASAP").~~ **Superseded Nov 12** (Sean: "the video should be under
+  the description... it's just weird putting the form on top of the video"): headline, one-line promise, video, who
+  the host is, the gift line, then the form; the sticky bars carry the CTA meanwhile. Desktop-only extras (booking strip, drawings, the frozen
   rail) are hidden; a bottom bar keyed to the hero form carries the CTA. Detail: [registration-page.md](registration-page.md) §25.
 - **VIP hero on phones:** the video stays visible, the order card right under it ([vip-page.md](vip-page.md)).
 - **Rows become readable rows:** Ana VIP week reads as rows (picture left, words right); each VIP item one column.
@@ -405,3 +407,31 @@ scenes ("dont remove the graphics", Nov 8). Never hide words: labels, tags and s
 feature to say plainly what the buyer gets (a tag like "Private WhatsApp access", "Lifetime access"), so labels
 that name the deliverable stay even when the headline is clever. A section keeps its own ground
 colour when a page's accent changes (Nov 9: "keep it pink").
+
+## 16. Made for the phone, not sized for it (Sean, Nov 12)
+
+"This is not just sized for a phone, but it's made for a phone user or an iPad user. It's not weird, and it's natural."
+The audience includes many 30 to 50 year olds on older phones.
+
+- Nothing sits in a side rail on phones: day badges, plant markers and dates go beside or above the text.
+- Buttons go full width (min 60px tall), labels balanced over two lines when they must wrap, "(free)" never alone.
+- Banners in sticky headers are one line; long explanations hide on phones (Ana `.kp-x`).
+- Desktop-only hints get a touch version (bookmark: "tap Share, then Add Bookmark" instead of ⌘ D).
+- Rows with a date beside the heading, not stacked under a picture; 2x2 grids where four cards were in a row.
+- Tap targets at least 44px; links in steps 16px.
+- iPads: the painted video window reaches past the video box, so give it room above and below (Ana: 15% and 18%).
+- Check at 320, 390, 820 and 1440 (plus 1024 and 1920 for headlines). Use real phone emulation (Playwright
+  `devices['iPhone 13']`): a desktop window shrunk to 320 is not a phone and shows overflow a phone never has.
+
+## 17. Headlines balance and fill their column (Sean, Nov 14)
+
+"It looks awkward... there's a lot of white noise and white gaps." A headline split into fixed lines looks fine for one
+copy and breaks the next time the copy changes (three short lines beside one long one).
+
+- Let the headline flow with `text-wrap: balance`; keep phrases whole with `white-space: nowrap` spans ("5x My Salary",
+  "in 2027,") and `&nbsp;` for a final pair ("Build&nbsp;First.").
+- Cap its width in `em` so every screen gets the same lockup (Ana: `max-width: 7.2em` gives If I Wanted to / 5x My
+  Salary / in 2027, Here's / What I'd Build First.).
+- Size it so the longest line fills about 97% of the column; measure line widths (a Range's client rects, grouped by
+  line) at every width from 320 to 1920 before saying done. Ana went about 14% bigger.
+- After a headline change, re-check: the link preview and meta (copy.md §14), the waitlist and any page that repeats it.

@@ -729,3 +729,26 @@ quality. Maybe there's a different way to make it faster."
     person's own pages; a quote says only what the recording says; a client photo is her own.
 15. **Branch first, publish on the word, check live.** Nothing goes live until "publish"; after it, check every page
     on the live domain at desktop and phone. See [page-sop.md](page-sop.md).
+
+## 17. Nov 9 to 22: VIP world, confirmations, phones, stills, headlines, loading
+
+Full account: `playbook/HANDOFF-pages-chat.md` in `seeeadd/2026-ana-calin`.
+
+- **VIP page, Nov 9:** from a yellow copy of registration to its own blue Aegean world (pre-rendered sea, the pink door
+  kept). First texture pass used runtime SVG filters and loaded slowly; a darker calm patch under the title was replaced
+  by a lighter one. The first "simplify" pass hid three labels; simplify now means cutting lines, never words.
+- **Confirmation pages, Nov 9 to 10:** columns became rows; the calendar became "Most important" and moved above email;
+  every date went local; the survey became the must-do step with the calculator as the reward.
+- **Offer Flow, Nov 9 to 14:** a mock-up reused from elsewhere → "make it its own thing" → a real app UI → a logo in four
+  passes (generic sticker, her sunflower, then painted from scratch) → Ana's own screen recording inside the window.
+- **Phones, Nov 12:** "made for the phone, not sized for it": video under the description, a still before playback,
+  a full-screen button, slim sticky bars; an old A/B cookie had hidden the bars from half of visitors.
+- **Headline, Nov 12 to 14:** five versions in three days, ending with Ana's "If I Wanted to 5x My Salary in 2027,
+  Here's What I'd Build First." Fixed lines left gaps; the headline now flows, balances and fills its column. Every
+  version needed the link preview and meta remade.
+- **Video stills, Nov 14:** the first frame caught Ana mid-word; she asked for a better one. Stills are now chosen from a
+  contact sheet, phones hold them until the tap, and the sound pill sits below her face with a play button in it.
+- **Loading, Nov 15:** sign-ups waited a few seconds with no sign of life; every waiting button now says what is
+  happening.
+- **Nov 17:** sign-ups stopped reaching Kit (error 401) because Ana's Kit account was unpaid; nothing on the site had
+  changed. The Sheet kept everyone.
