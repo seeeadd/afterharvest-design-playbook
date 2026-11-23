@@ -151,3 +151,7 @@ State of each page at Nov 22: `playbook/HANDOFF-pages-chat.md` section 3. Confir
   "life" for "live", "roof" for "proof", "Kalin" for "Calin"; that isn't damage.
 - **Open:** she says "less than 300 people on her email list" while Jill's note says "300ish audience". Ask before
   reusing that line.
+- **Live webinar slides (Day 1 finished Nov 23, 2026):** the design system, Sean's slide taste, the build kit and the
+  Canva pipeline are in seeeadd/ah-launch-library `clients/ana-calin/design/DESIGN_SYSTEM.md`; the Day 2 designer gets
+  `DESIGNER_GUIDE.md` and `DAY2_PROMPT.md` there. Three recurring painted characters (Writer; New teacher = the
+  writer's colleague; Parent, a man) live in Ana's repo `tools/paint/slides/`.
