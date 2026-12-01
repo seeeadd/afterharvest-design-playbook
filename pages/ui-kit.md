@@ -760,3 +760,5 @@ think this is broken." Every button that waits on the network or a redirect show
 looks like a button does what the page's real button does (Ana: the Offer Flow window's "Save my offer stack" opens the
 sign-up), with a readable minimum size and a 44px tap area. Only the purely decorative parts stay hidden from screen
 readers.
+
+- Mockups and product screens are judged at the size they show on the page: every word 12 px or more on desktop and 11 px on phones. Crop to the part that matters instead of shrinking the whole screen; give phones their own crop (Winnow, Dec 2).
