@@ -34,6 +34,7 @@
   - the live group review;
   - the Offer Clarity Sprint.
 - **Program:** The Exit Lab.
+- **Where she shares (Dec 1):** her Substack (How We Grow: posts, Notes, chat, Lives with Write · Build · Scale) and Kit emails, not Instagram first. Shareable assets are made for email and Substack; IG is an extra.
 - **Kit (email):** Ana's account "Substackulous". The site's Kit API (sign-ups, waitlist, survey, VIP tags, live counter)
   only works while the account is paid. Nov 17 to 21 it was unpaid, Kit blocked the API and every sign-up logged "error
   401" in the Sheet's Kit column (the Sheet kept them all); Ana paid and it came back. If the Kit column shows 401, check
