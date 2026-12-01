@@ -230,6 +230,10 @@ Each entry: Jason's words, what it means on a web page, where it is on Ana's pag
 - **Next client:** write the three labels once in the copy doc, then grep the page for every place they appear
   before each publish.
 
+- **Never behind a toggle (Sean, Dec 2, Ana's offer long).** The plan, the weeks and the method are shown open, as a
+  roadmap or a growing object, never as accordions or tabs: "why are you toggling that? Don't toggle that. Make a roadmap
+  or something: something nice, something visual". Toggles are for FAQs only.
+
 ### 2.10 Slide inside a slide, and the open loop
 
 - **Jason:** "So much of what you can do in the introduction to tease an audience is to just literally show a slide
