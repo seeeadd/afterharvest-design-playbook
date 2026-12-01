@@ -56,6 +56,8 @@
   - cream paper `#FFF8EE`;
   - tints: blue `#BFD7EC` / `#9DBEDD`, pink `#FFC6DE`, yellow `#FFE27A`.
   - Use yellow and white as the base with colour in shapes; never whole yellow backgrounds or muddy greys.
+  - Her dark is espresso honey brown `#2B1F12` (tiles `#3D2C18` / `#523B20`), not black: buttons, timers, tickets,
+    the price. Black only as a rare accent, and few dark sections (Sean, Dec 2: black "so random ... out of character").
 - **Type:**
   - Instrument Serif for headlines and pulled lines;
   - Manrope for everything read, numbers and small labels;
