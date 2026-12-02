@@ -29,6 +29,10 @@
    `scrollWidth > innerWidth`, no page errors, forms submit to the VIP page).
 6. **Commit to the work branch** after each finished change, with a message that says what changed and why.
 7. **Report**: what changed, where to look, a screenshot, and anything still open. Short. No jargon.
+8. **Speed (Sean, Dec 2, twice: "You're taking too long", "taking too long here").** When Sean sends several notes,
+   do the quick ones first and ship each finished piece at once (publish it when publishing is authorized); never
+   hold done work back for a slow item. Keep checks to what the change can break, and tell him in one line what you
+   are on while you work.
 
 ## C. Publishing
 
