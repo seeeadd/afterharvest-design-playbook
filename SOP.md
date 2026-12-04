@@ -34,6 +34,13 @@
    hold done work back for a slow item. Keep checks to what the change can break, and tell him in one line what you
    are on while you work.
 
+**Every launch: make the live link first (Sean, Dec 4, 2026).** Before registration opens, make one short link on the
+client's domain (`/live`, plus `/vip-live` if there is a VIP room). Put it in the calendar events, confirmation pages,
+emails and WhatsApp from day one. Until the room exists it opens a page with the date and a calendar button. Later it
+forwards to Zoom or any other platform, then to the replay or the offer. Use a temporary redirect (302), never permanent.
+In a public repo keep the meeting link in the host's private settings. Test it before each session, keep a backup room,
+and have the host turn on the waiting room. Example: `api/ana-live.js` in 2026-ana-calin.
+
 ## C. Publishing
 
 Only on Sean's "publish" / "pub" / "push it live". Fast-forward push the work branch to main, wait about 40 s,
