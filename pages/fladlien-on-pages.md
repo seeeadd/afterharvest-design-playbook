@@ -578,6 +578,21 @@ Numbers refer to section 2.
 - Sean (Nov 4): the video should follow the Fladlien rules "more important if it's used in the video". That job's
   brief is `../video-editing.md` (and Ana's `tools/film/FLADLIEN-FOR-VIDEO.md`); this file covers pages.
 
+### 4.12 Replay pages and member kits (Ana, Dec 5)
+
+- **The video is the biggest thing.** The title is small (Jason V01 13:18); on a phone the player starts inside
+  the first screen. Every non-playing state (coming up, live, unlocking, processing, expired) lives inside the frame
+  with the same words and a countdown, never a blank box.
+- **The days once, with progress.** One tracker in the header with the registration labels ("Your people / What to
+  sell / The path"), done ticked and small, now big, locked faded. No second copy of it as pills or a side list.
+- **Show the day.** The day's real slides under the player, with a source line ("From the Day 1 slides").
+- **Upsells.** Free vs VIP as a small table built row by row, the free column honest ("48 hours each", "no"); the
+  paid offer card in Jason's CTA layout (what you get, the promise big, the price small, one button).
+- **Member kit.** The one to watch now is a clean card (slide beside a solid panel and one button), never text laid
+  over a busy slide; done rows ticked, locked rows tinted; painted part icons from the sales page, so buyers see the
+  same four things they bought. Sean: the kit looks like the tier it belongs to (VIP blue, the VIP sea in the top
+  band only, the lifetime badge), on the brand's cream page.
+
 ---
 
 ## 5. Judging a page against Jason
