@@ -316,6 +316,10 @@ Full rules: [registration-page.md](registration-page.md) §23, [vip-page.md](vip
 - **Grounds come from the client's fresh palette tints;** no muddy beige or grey, no grey texture overlays. Sean: "im
   not a fan of this puke poop grey color they dont really go well". Ana: cream default, sunflower cream `#FFF1C9`
   for "Where are you right now?", blush for "A life left to enjoy it".
+- **Rhythm: colour, then a neutral, then colour.** Not every section gets a colour: the long reading sections sit on
+  cream or a soft peach, colour marks the big moments, and neighbours never share a ground (peach never touches pink).
+  Sean (Dec 5): "not a fan of that color it looks sad" (linen/beige), then "not all should be colored use cream or bone
+  too for contrast and breathing", then "i meant cream + peach not bone". Ana: cream `#FFFDF8`, peach `#FFEADB`.
 - **A background metaphor must read at a glance.** Faint lines that do not read as the thing are replaced. Decorative
   connectors hide on phones when cards stack (Ana: the three roads in the picker are hidden on phones).
 - **Matching sections across a funnel share the same finish** (Ana: the yellow footer carries the same grain on the
