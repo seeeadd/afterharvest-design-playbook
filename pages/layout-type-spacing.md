@@ -457,3 +457,4 @@ copy and breaks the next time the copy changes (three short lines beside one lon
 - Size it so the longest line fills about 97% of the column; measure line widths (a Range's client rects, grouped by
   line) at every width from 320 to 1920 before saying done. Ana went about 14% bigger.
 - After a headline change, re-check: the link preview and meta (copy.md §14), the waitlist and any page that repeats it.
+- Repeated blocks (week cards, slides) each get their own frame: the block's brand colour as a stage behind its picture, its own pattern, a tag. The same frame on every block reads as generic (Sean, Dec 5: "a bit generic", "per block").
