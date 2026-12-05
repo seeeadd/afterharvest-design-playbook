@@ -322,6 +322,11 @@ Full rules: [registration-page.md](registration-page.md) §23, [vip-page.md](vip
   too for contrast and breathing", then "i meant cream + peach not bone". Ana: cream `#FFFDF8`, peach `#FFEADB`.
   No pastel blue as a section ground (Sean, Dec 5: "ew dont use paste blue as bg"): blue lives in shapes and type. Spread
   the colours too, so one colour never takes over a stretch of the page. Ana: sun `#FFF3C2`, rose `#FFE9F3`.
+- **Recolour only the sections Sean names.** A page-wide ground pass breaks things he never asked about: on Dec 5 it
+  turned Ana's deep blue "That's the month" (white type) into peach and the type vanished. Sean: "wtf happened", "puyt
+  it back only change what i told you abt before". Before any ground change, list each section's ground and text colour;
+  a dark section with light type keeps its dark ground. Soft pastel yellow grounds are out too ("also all the yellow
+  pastel bgs").
 - **A background metaphor must read at a glance.** Faint lines that do not read as the thing are replaced. Decorative
   connectors hide on phones when cards stack (Ana: the three roads in the picker are hidden on phones).
 - **Matching sections across a funnel share the same finish** (Ana: the yellow footer carries the same grain on the
