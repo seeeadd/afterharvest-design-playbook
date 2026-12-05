@@ -34,6 +34,15 @@ what he approved ("the most perfect VIP page we have ever built").
 Exact layout, spacing, icons and fonts of the app; brand colours only where the app allows them (avatars, accents,
 content).
 
+**Names in a mockup come from name records, never from habit** (Sean, Dec 5: "pls use other names for everything i
+always see priya sam maya and jo lol", "make a research for new names", "not just them"). Maya, Priya, Sam, Jo, Lena, Mei
+and their like are the names an assistant reaches for, so they turn up in every job. Decide who the mockup shows (their
+age and country), take first names from that cohort's birth records (US: the Social Security decade tables; England
+and Wales: the ONS/GRO top 100 lists), skip the top ten and any first name of a real person on the client's pages, and
+write the picks in the client's file so every page, deck and video shows the same people. First name only, or first
+name and one initial, so no mockup name can pass for a real customer. Real people (wins, guests, quotes) are never
+renamed, and a name the client says aloud in her own talk is her copy: ask before changing it.
+
 **But never copy a trademark closely.** App icons and logos of real brands get an original stand-in that reads the
 same: a green circle with a white camera for a video call, not FaceTime's rounded square.
 

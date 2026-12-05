@@ -120,6 +120,28 @@
 
 State of each page at Nov 22: `playbook/HANDOFF-pages-chat.md` section 3. Confirmation pages: `pages/confirmation-pages.md`.
 
+## Mockup names (Dec 5)
+
+The made-up people in Ana's mockups. Use these and no others; add a row here before a new one appears anywhere.
+Rule and method: `graphics.md` section 2.
+
+| mockup | names | where |
+|---|---|---|
+| readers of the example newsletter "Back to Work" (first replies in the inbox, newest first) | Kirsty, Monique, Natasha, Leanne, Gemma, Courtney | `/join/`, `/program/`, Day 2 stage deck slide 92 (Gemma, Courtney) |
+| the same readers on launch morning (lock screen, "Re: Last call") | Gemma 8:03, Natasha 8:06, Kirsty 8:11, Courtney 8:14 | `/join/`, `/program/` |
+| VIP Q&A and the VIP WhatsApp group | Heidi M., Darren P., Colleen R. | `/vip/` |
+
+- They replaced Sam, Lena, Priya, Dana, Jo, Maya and Rosa D., Mei L., Claire B. (Sean: "i always see priya sam maya and jo").
+- Where they come from: the readers are mothers going back to work, so women born in the 1980s.
+  US Social Security, top 200 names for 1980s births (https://www.ssa.gov/oact/babynames/decades/names1980s.html):
+  Courtney 37, Natasha 72, Heidi 108, Monique 125, Colleen 152, Darren 172 (boys).
+  General Register Office, England and Wales, top 100 for 1984 (read at babynames.ch): Gemma 3, Leanne 26, Kirsty 42,
+  Natasha 47, Darren 33 (boys). None of Maya, Priya or Jo is on either women's list; Sam is on the UK boys' list only (72).
+- Never renamed: real people (the wins, the guests, Jill on Day 2 slide 144). Ana's own example people in her talks
+  (Day 1 "Maya", Day 2 "Sam" on slides 25 to 29) are her approved copy: open with Sean, Dec 5.
+- Old copies still carry the old names and are not served from a link: `join-v6/`, `program-v6/`, `v1/`, `v2/`,
+  `tools/offer-pages/program.src.html`.
+
 ## Videos
 
 - **Fresh chat about her videos?** Read `playbook/HANDOFF-video-chat.md` in `seeeadd/2026-ana-calin` first, then
