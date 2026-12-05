@@ -334,6 +334,10 @@ Full rules: [registration-page.md](registration-page.md) §23, [vip-page.md](vip
 - **Compact means the design, not only the padding.** Sean (Dec 5): "can you make the page a bit more compact", then
   "more compact looking not just spacing". One tighter heading scale (36 to 48px, 56 for the big moments), long lists
   folded (the FAQ opens one answer at a time), long letters in two columns on laptops, smaller pictures, body a size down.
+- **Every line passes contrast before a publish.** Sean (Dec 5): "fix text colors etc. make sure everythings readable".
+  Check every text element against the real ground behind it, gradients included (AA: 4.5 to 1 small, 3 to 1 large), on
+  laptop and phone: soft white on a blue goes full cream, the blue starts from the deeper stop, pink labels on pink
+  cards go deeper, greys inside mockups go darker. Text on a photo gets a soft shadow and a look by eye.
 - **A background metaphor must read at a glance.** Faint lines that do not read as the thing are replaced. Decorative
   connectors hide on phones when cards stack (Ana: the three roads in the picker are hidden on phones).
 - **Matching sections across a funnel share the same finish** (Ana: the yellow footer carries the same grain on the
