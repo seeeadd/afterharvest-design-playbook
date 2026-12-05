@@ -79,6 +79,10 @@
   - rating: real but thin, so it's elevated in the same direction: the painted look (graphics §3b), with watercolour,
     gouache, pencil, more shadow, texture and detail ("a bit too simple, elevate it");
   - made by Claude with the paint engine; Gemini only for her photos and sometimes badges.
+  - product photos (Dec 5, Sean): the offer's parts photographed as real objects in Gemini (a day pad, the marked
+    printout, a kraft Vault box, a spiral workbook, the certificate in an envelope, real devices in hand), always
+    from Claude's exact designs attached; the pack is `assets/offer/GEMINI-PHYSICAL-dec5.md` in her repo. The kit
+    photo carries "Shown as objects so you can see it all at once. Everything in The Exit Lab is online."
 - **Voice:** first person, warm, plain, a little dry ("Very efficient."). No hype, no scolding, no pressure. No em
   dashes.
 
