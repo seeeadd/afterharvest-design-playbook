@@ -320,6 +320,8 @@ Full rules: [registration-page.md](registration-page.md) §23, [vip-page.md](vip
   cream or a soft peach, colour marks the big moments, and neighbours never share a ground (peach never touches pink).
   Sean (Dec 5): "not a fan of that color it looks sad" (linen/beige), then "not all should be colored use cream or bone
   too for contrast and breathing", then "i meant cream + peach not bone". Ana: cream `#FFFDF8`, peach `#FFEADB`.
+  No pastel blue as a section ground (Sean, Dec 5: "ew dont use paste blue as bg"): blue lives in shapes and type. Spread
+  the colours too, so one colour never takes over a stretch of the page. Ana: sun `#FFF3C2`, rose `#FFE9F3`.
 - **A background metaphor must read at a glance.** Faint lines that do not read as the thing are replaced. Decorative
   connectors hide on phones when cards stack (Ana: the three roads in the picker are hidden on phones).
 - **Matching sections across a funnel share the same finish** (Ana: the yellow footer carries the same grain on the
