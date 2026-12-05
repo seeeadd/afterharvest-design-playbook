@@ -138,7 +138,7 @@ Rule and method: `graphics.md` section 2.
   General Register Office, England and Wales, top 100 for 1984 (read at babynames.ch): Gemma 3, Leanne 26, Kirsty 42,
   Natasha 47, Darren 33 (boys). None of Maya, Priya or Jo is on either women's list; Sam is on the UK boys' list only (72).
 - Never renamed: real people (the wins, the guests, Jill on Day 2 slide 144). Ana's own example people in her talks
-  (Day 1 "Maya", Day 2 "Sam" on slides 25 to 29) are her approved copy: open with Sean, Dec 5.
+  (Day 1 "Maya", Day 2 "Sam" on slides 25 to 29) are her approved copy and stay (Sean, Dec 5: "Leave Sam").
 - Old copies still carry the old names and are not served from a link: `join-v6/`, `program-v6/`, `v1/`, `v2/`,
   `tools/offer-pages/program.src.html`.
 
