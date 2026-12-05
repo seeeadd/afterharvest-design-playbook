@@ -327,6 +327,13 @@ Full rules: [registration-page.md](registration-page.md) §23, [vip-page.md](vip
   it back only change what i told you abt before". Before any ground change, list each section's ground and text colour;
   a dark section with light type keeps its dark ground. Soft pastel yellow grounds are out too ("also all the yellow
   pastel bgs").
+- **Colour stays inside the client's brand.** When Sean drops pastels, use the brand's strong colours, not new hues.
+  Sean (Dec 5): "also not a fan of pastel pink and blue and yellow. use other colors..." then, at clay and olive,
+  "NOOOO use ana's branding still". Ana: sunflower `#FFD400`, Greek blue (`#1B63A9` gradient), warm ink `#1A1412`, with
+  light type where the ground is dark.
+- **Compact means the design, not only the padding.** Sean (Dec 5): "can you make the page a bit more compact", then
+  "more compact looking not just spacing". One tighter heading scale (36 to 48px, 56 for the big moments), long lists
+  folded (the FAQ opens one answer at a time), long letters in two columns on laptops, smaller pictures, body a size down.
 - **A background metaphor must read at a glance.** Faint lines that do not read as the thing are replaced. Decorative
   connectors hide on phones when cards stack (Ana: the three roads in the picker are hidden on phones).
 - **Matching sections across a funnel share the same finish** (Ana: the yellow footer carries the same grain on the
