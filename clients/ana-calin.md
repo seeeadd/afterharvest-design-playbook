@@ -35,6 +35,7 @@
   - the Offer Clarity Sprint.
 - **Program:** The Exit Lab.
 - **Where she shares (Dec 1):** her Substack (How We Grow: posts, Notes, chat, Lives with Write · Build · Scale) and Kit emails, not Instagram first. Shareable assets are made for email and Substack; IG is an extra.
+- **Flodesk (Dec 9, 2026):** Sean is moving Ana's emails from Kit to Flodesk because Kit mail lands in spam. Bring the pictures over too (Flodesk needs uploaded images). Substack can't target VIPs, so VIP links stay off it. Hand-off: `tools/flodesk/ANA-FLODESK-AND-SUBSTACK.md` in 2026-ana-calin.
 - **Kit (email):** Ana's account "Substackulous". The site's Kit API (sign-ups, waitlist, survey, VIP tags, live counter)
   only works while the account is paid. Nov 17 to 21 it was unpaid, Kit blocked the API and every sign-up logged "error
   401" in the Sheet's Kit column (the Sheet kept them all); Ana paid and it came back. If the Kit column shows 401, check
