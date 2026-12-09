@@ -119,6 +119,11 @@
 | `/program/` | The Exit Lab |
 | `/exit-number/` | calculator |
 | `/waitlist/` | early-invite waitlist (same headline as registration) |
+| `/join/` | The Exit Lab, short offer page |
+| `/built-for-you/` | Built For You, the $3,000 one-click upsell after the Lab (10 places, Dec 9) |
+| `/welcome/` | Exit Lab welcome; the ThriveCart success page after the upsell's Yes or No |
+
+**Checkout (Dec 9).** The Exit Lab sells on ThriveCart again (https://creatingowners.thrivecart.com/the-exit-lab/, Ana fixed it Dec 9; Stripe links were the stopgap Dec 8). The success page stays /welcome/; Built For You is an upsell in the Exit Lab funnel on our custom page with ThriveCart's embed, which is what makes it one-click.
 
 State of each page at Nov 22: `playbook/HANDOFF-pages-chat.md` section 3. Confirmation pages: `pages/confirmation-pages.md`.
 
