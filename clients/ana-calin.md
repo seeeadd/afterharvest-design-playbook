@@ -174,3 +174,6 @@ State of each page at Nov 22: `playbook/HANDOFF-pages-chat.md` section 3. Confir
 - **No client names (Sean, Dec 9: "no dont name").** Never name After Harvest clients on Ana's pages or emails. Team credibility stays general: experts, many creators, backend for some of the biggest creators in the space; no counts, no revenue.
 - **What the team may claim on Ana's pages (Sean, Dec 9):** the team made her webinar slides, ran the live days and wrote her launch emails (with the pages), and works full time. Still unconfirmed: whether we take buyers off the pitch emails in the buyer's own tool and test-buy the checkout we build (keep those as general practice until Sean says yes).
 - **Built For You scope (Sean, Dec 9, after Ana's video):** Ana stays Feb to Jul (six months). The team also does domain setup, course setup, meeting scheduling and welcome pages, on top of the sales page, checkout, thank-you page and sales emails.
+
+- Revenue figure: write "$1,400,000+" in full, never "$1.4M" (Sean, Dec 16).
+- /exit-lab/ hero eyebrow stays "Join Me in January" (Sean, Dec 16).
