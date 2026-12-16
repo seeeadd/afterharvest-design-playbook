@@ -178,3 +178,4 @@ State of each page at Nov 22: `playbook/HANDOFF-pages-chat.md` section 3. Confir
 - Revenue figure: write "$1,400,000+" in full, never "$1.4M" (Sean, Dec 16).
 - /exit-lab/ hero eyebrow stays "Join Me in January" (Sean, Dec 16).
 - Audience skews older: body copy 18 to 21px, weight 500, near-black; no light-grey small text (Sean, Dec 16).
+- 2026-12-16 (Ana, site): Ana asked that all the old entry pages send latecomers to /exit-lab. Live: /, /index.html, /join, /program (+ -v6/-v8 copies), /v1, /v2, /waitlist, /vip, /partner all 307 to /exit-lab/ (vercel.json, UTMs kept). Kept live: /welcome, /built-for-you, /replays + replay pages, /confirmed, /vip-confirmed, /zoom, /google-calendar, /exit-number, /2027. Redirects are temporary (307) so they can be undone by editing vercel.json.
