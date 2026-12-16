@@ -177,3 +177,4 @@ State of each page at Nov 22: `playbook/HANDOFF-pages-chat.md` section 3. Confir
 
 - Revenue figure: write "$1,400,000+" in full, never "$1.4M" (Sean, Dec 16).
 - /exit-lab/ hero eyebrow stays "Join Me in January" (Sean, Dec 16).
+- Audience skews older: body copy 18 to 21px, weight 500, near-black; no light-grey small text (Sean, Dec 16).
